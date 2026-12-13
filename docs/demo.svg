@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="481" viewBox="0 0 920 481" role="img" aria-label="wirelens — Layered Network Path Diagnostic CLI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="481" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="1.2"/>
+  <path d="M1 14 Q1 1 14 1 L906 1 Q919 1 919 14 L919 42 L1 42 Z" fill="#1c2128"/>
+  <line x1="1" y1="42" x2="919" y2="42" stroke="#30363d" stroke-width="1"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="21" r="6" fill="#27c93f"/>
+  <text x="460" y="26" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">wirelens — Layered Network Path Diagnostic CLI</text>
+  <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">$</tspan><tspan fill="#e6edf3"> wirelens https://cloudflare.com --dns 1.1.1.1</tspan></text>
+  <text x="24" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">wirelens v0.1.1  </tspan><tspan fill="#8b949e">Target: </tspan><tspan fill="#58a6ff" font-weight="700">https://cloudflare.com/</tspan><tspan fill="#8b949e">  (Total 142.8ms)</tspan></text>
+  <text x="24" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">1. DNS Resolution</tspan></text>
+  <text x="24" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#3fb950" font-weight="700">[OK]</tspan><tspan fill="#e6edf3"> System DNS (3.4ms)   IPv4: 198.18.4.149 </tspan><tspan fill="#d29922" font-weight="700">[FAKE-IP]</tspan></text>
+  <text x="24" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#3fb950" font-weight="700">[OK]</tspan><tspan fill="#e6edf3"> Direct 1.1.1.1 (14.2ms): 104.16.132.229 </tspan><tspan fill="#58a6ff">[PUBLIC]</tspan><tspan fill="#e6edf3">, 2606:4700::6810:85e5 </tspan><tspan fill="#58a6ff">[PUBLIC]</tspan></text>
+  <text x="24" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">2. Layer Timing Waterfall</tspan></text>
+  <text x="24" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#8b949e">  DNS        [</tspan><tspan fill="#58a6ff">##</tspan><tspan fill="#8b949e">....................]     3.4ms  </tspan><tspan fill="#3fb950" font-weight="700">[OK]</tspan></text>
+  <text x="24" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#8b949e">  TCP IPv4   [</tspan><tspan fill="#58a6ff">#</tspan><tspan fill="#8b949e">.....................]     1.0ms  </tspan><tspan fill="#3fb950" font-weight="700">[OK]</tspan><tspan fill="#e6edf3"> 198.18.4.149 </tspan><tspan fill="#d29922" font-weight="700">[FAKE-IP]</tspan></text>
+  <text x="24" y="299" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#8b949e">  TLS        [</tspan><tspan fill="#58a6ff">###########</tspan><tspan fill="#8b949e">...........]    62.3ms  </tspan><tspan fill="#3fb950" font-weight="700">[OK]</tspan><tspan fill="#e6edf3"> TLSv1_3 / ALPN:h2</tspan></text>
+  <text x="24" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#8b949e">  HTTP TTFB  [</tspan><tspan fill="#58a6ff">##############</tspan><tspan fill="#8b949e">........]    76.1ms  </tspan><tspan fill="#3fb950" font-weight="700">[OK]</tspan><tspan fill="#e6edf3"> HTTP/2 301</tspan></text>
+  <text x="24" y="341" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#8b949e">  QUIC / H3  [</tspan><tspan fill="#3fb950">############</tspan><tspan fill="#8b949e">..........]    68.4ms  </tspan><tspan fill="#3fb950" font-weight="700">[OK]</tspan><tspan fill="#e6edf3"> QUIC ALPN:h3</tspan></text>
+  <text x="24" y="383" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">3. Diagnostic Findings</tspan></text>
+  <text x="24" y="404" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#d29922" font-weight="700">[WARN]</tspan><tspan fill="#e6edf3"> (FAKE_IP_DETECTED) System DNS returned RFC 2544 Fake-IP (198.18.0.0/15).</tspan></text>
+  <text x="24" y="425" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#d29922" font-weight="700">[WARN]</tspan><tspan fill="#e6edf3"> (DNS_DISCREPANCY) System DNS and direct 1.1.1.1 returned disjoint IP sets.</tspan></text>
+  <text x="24" y="446" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#3fb950" font-weight="700">[OK]  </tspan><tspan fill="#e6edf3"> (HTTP3_OK) QUIC/H3 handshake succeeded in 68.4ms.</tspan></text>
+</svg>

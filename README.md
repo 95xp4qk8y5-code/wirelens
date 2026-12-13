@@ -6,6 +6,8 @@
 
 **Layer-by-layer network path, DNS, dual-stack TCP, TLS, HTTP/2, and HTTP/3 (QUIC) diagnostic CLI — single Rust binary, zero OpenSSL dependencies.**
 
+![wirelens terminal demo](./docs/demo.svg)
+
 Instead of stitching together `dig`, `curl -w`, `openssl s_client`, and guessing why a site feels sluggish or whether HTTP/3 is actually working, `wirelens` probes every layer concurrently and prints an accessible timing waterfall with actionable root-cause findings.
 
 ## What wirelens Diagnoses in One Command
@@ -66,7 +68,15 @@ Nameservers: 192.168.1.2
 
 ## Installation
 
-Download prebuilt single binaries (Linux x86_64, macOS Apple Silicon, Windows x86_64 + `SHA256SUMS.txt`) from [GitHub Releases](https://github.com/95xp4qk8y5-code/wirelens/releases/latest):
+```bash
+# macOS (Apple Silicon) & Linux (x86_64) via Homebrew
+brew install 95xp4qk8y5-code/tap/wirelens
+
+# Or install directly from GitHub with Cargo
+cargo install --git https://github.com/95xp4qk8y5-code/wirelens
+```
+
+Or download prebuilt single binaries (Linux x86_64, macOS Apple Silicon, Windows x86_64 + `SHA256SUMS.txt`) from [GitHub Releases](https://github.com/95xp4qk8y5-code/wirelens/releases/latest):
 
 ```bash
 # Linux (x86_64)
@@ -76,9 +86,6 @@ curl -fsSL https://github.com/95xp4qk8y5-code/wirelens/releases/latest/download/
 # macOS (Apple Silicon)
 curl -fsSL https://github.com/95xp4qk8y5-code/wirelens/releases/latest/download/wirelens-v0.1.1-aarch64-apple-darwin.tar.gz | tar -xz
 ./wirelens https://cloudflare.com --dns 1.1.1.1
-
-# Or install directly from GitHub with Cargo
-cargo install --git https://github.com/95xp4qk8y5-code/wirelens
 ```
 
 ## Building from Source
