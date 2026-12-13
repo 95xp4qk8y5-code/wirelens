@@ -1,6 +1,6 @@
 [package]
 name = "wirelens"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.80"
 description = "Layer-by-layer network path, DNS, dual-stack TCP, TLS, HTTP/2, and HTTP/3 (QUIC) diagnostic CLI."

@@ -1,5 +1,9 @@
 # wirelens
 
+[![CI](https://github.com/95xp4qk8y5-code/wirelens/actions/workflows/ci.yml/badge.svg)](https://github.com/95xp4qk8y5-code/wirelens/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/95xp4qk8y5-code/wirelens)](https://github.com/95xp4qk8y5-code/wirelens/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 **Layer-by-layer network path, DNS, dual-stack TCP, TLS, HTTP/2, and HTTP/3 (QUIC) diagnostic CLI — single Rust binary, zero OpenSSL dependencies.**
 
 Instead of stitching together `dig`, `curl -w`, `openssl s_client`, and guessing why a site feels sluggish or whether HTTP/3 is actually working, `wirelens` probes every layer concurrently and prints an accessible timing waterfall with actionable root-cause findings.
@@ -58,6 +62,23 @@ Nameservers: 192.168.1.2
 4. Diagnostic Findings
   [WARN] (IPV6_BLACKHOLE) AAAA record exists but IPv6 TCP failed...
   [OK] (HTTP3_FASTER) QUIC/H3 handshake (54.1ms) beat TCP+TLS (79.6ms) by 25.5ms.
+```
+
+## Installation
+
+Download prebuilt single binaries (Linux x86_64, macOS Apple Silicon, Windows x86_64 + `SHA256SUMS.txt`) from [GitHub Releases](https://github.com/95xp4qk8y5-code/wirelens/releases/latest):
+
+```bash
+# Linux (x86_64)
+curl -fsSL https://github.com/95xp4qk8y5-code/wirelens/releases/latest/download/wirelens-v0.1.1-x86_64-unknown-linux-gnu.tar.gz | tar -xz
+./wirelens https://cloudflare.com --dns 1.1.1.1
+
+# macOS (Apple Silicon)
+curl -fsSL https://github.com/95xp4qk8y5-code/wirelens/releases/latest/download/wirelens-v0.1.1-aarch64-apple-darwin.tar.gz | tar -xz
+./wirelens https://cloudflare.com --dns 1.1.1.1
+
+# Or install directly from GitHub with Cargo
+cargo install --git https://github.com/95xp4qk8y5-code/wirelens
 ```
 
 ## Building from Source
